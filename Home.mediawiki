@@ -23,6 +23,9 @@ string_find_replace($string, '%', '$');
 string_find_replace($string, string_case_insensative('/'), '$');
 string_find_replace($string, ['%' => '$', 'x' => 'X']);
 
+string_find_first_position($string, '/');
+string_find_last_position($string, '/');
+
 string_to_uppercase($string);
 string_to_lowercase($string);
 string_capitalize($string);
