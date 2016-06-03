@@ -1,7 +1,4 @@
 ```php
-string_before($email, '@');
-string_after($email, '@');
-
 string_first_chars($string, 20);
 string_last_chars($string, 6);
 string_between_chars($string, 7, 12);
@@ -10,21 +7,26 @@ string_remove_first_chars($string, 10);
 string_remove_last_chars($string, 10);
 string_remove_between_chars($string, 7, 12);
 
+string_replace_between_chars($string, 7, 12, $replacement);
+
 string_contains($string, '@');
 string_begins_with($string, 'abc');
 string_ends_with($string, 'xyz');
 
 string_length($string);
-string_count_substring($string, '/');
-string_count_substring($string, string_case_insensative('/'));
 
-string_replace_between_chars($string, 7, 12, 'foo');
-string_find_replace($string, '%', '$');
-string_find_replace($string, string_case_insensative('/'), '$');
+string_find($string, '/')->count();
+string_find($string, '%')->replace('$');
+string_find($string, string_case_insensative('/'))->count();
+
+string_find($string, '/')->first()->position;
+string_find($string, '/')->last()->position;
+string_find($string, '/')[2]->position;
+
+string_find($string, '/')->first()->getBefore();
+string_find($string, '/')->first()->getAfter();
+
 string_find_replace($string, ['%' => '$', 'x' => 'X']);
-
-string_find_first_position($string, '/');
-string_find_last_position($string, '/');
 
 string_to_uppercase($string);
 string_to_lowercase($string);
