@@ -1,0 +1,30 @@
+```php
+string_before($email, '@');
+string_after($email, '@');
+
+string_first_chars($string, 20);
+string_last_chars($string, 6);
+string_between_chars($string, 7, 12);
+
+string_remove_first_chars($string, 10);
+string_remove_last_chars($string, 10);
+string_remove_between_chars($string, 7, 12);
+
+string_contains($string, '@');
+string_begins_with($string, 'abc');
+string_ends_with($string, 'xyz');
+
+string_length($string);
+string_count_substring($string, '/');
+string_count_substring($string, string_case_insensative('/'));
+
+string_replace_between_chars($string, 7, 12, 'foo');
+string_find_replace($string, '%', '$');
+string_find_replace($string, string_case_insensative('/'), '$');
+string_find_replace($string, ['%' => '$', 'x' => 'X']);
+
+string_to_uppercase($string);
+string_to_lowercase($string);
+string_capitalize($string);
+string_capitalize_words($string);
+```
